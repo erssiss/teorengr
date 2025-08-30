@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Teoren Shop | Modern & Shpërblues</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">Teoren<span> Group.</span></div>
+    <button class="hamburger" id="mobile-menu" aria-label="Ndrysho navigimin"><span></span><span></span><span></span></button>
+    <nav class="nav" id="site-nav">
+      <a href="index.html">Kryesore</a>
+      <a href="products.html">Produktet</a>
+      <a href="brands.html">Brandet</a>
+      <a href="about.html">Rreth nesh</a>
+      <a href="contact.html">Na Kontaktoni</a>
+      <a href="rewards.html">Shpërblimet</a>
+
+      <button id="auth-btn">Hyr</button>
+    </nav>
+  </header>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+  <div class="carousel">
+    <div class="slide active">
+      <div class="slide-bg"></div>
+      <div class="hero-content">
+        <h1><span class="accent">Teoren </span> Group</h1>
+        <p>Së bashku, drejt një të ardhmeje plot DRITË!</p>
+        <div class="hero-ctas">
+          <button class="btn btn-primary">Eksploro Tani</button>
+          <a href="#rewards" class="btn btn-ghost">Shiko Shpërblimet</a>
+        </div>
+        <div class="hero-badges">
+          <span><i class="fa-solid fa-truck"></i> Transport Falas 99€+</span>
+        </div>
+      </div>
+    </div>
+    <div class="slide">
+      <div class="slide-bg"></div>
+      <div class="hero-content">
+        <h1>Banjo <span class="accent">Moderne</span></h1>
+        <p>Krijoni banjon tuaj të përsosur me armaturat dhe materialet më të mira</p>
+        <div class="hero-ctas">
+          <button class="btn btn-primary">Dizajno Banjon</button>
+          <a href="#products" class="btn btn-ghost">Shiko Koleksionin</a>
+        </div>
+      </div>
+    </div>
+    <div class="slide">
+      <div class="slide-bg"></div>
+      <div class="hero-content">
+        <h1>Elektronika <span class="accent">Intelligjente</span></h1>
+        <p>Pajisje elektronike të avancuara për shtëpinë tuaj të mençur</p>
+        <div class="hero-ctas">
+          <button class="btn btn-primary">Bli Elektronikë</button>
+          <a href="#AboutUs" class="btn btn-ghost">Mëso Më Shumë</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Carousel controls -->
+  <div class="carousel-controls">
+    <span class="prev">&#10094;</span>
+    <span class="next">&#10095;</span>
+  </div>
+
+  <!-- Dots -->
+  <div class="carousel-dots"></div>
+</section>
+
+<!-- Brand Marquee -->
+<section class="brands" id="Brands">
+  <div class="marquee">
+    <div class="track">
+      <span>Eglo</span>
+      <span>Ecosoft</span>
+      <span>Vitra</span>
+      <span>Onsi-Plast</span>
+      <span>Kludi</span>
+      <span>Horoz Electric</span>
+      <span> Ceremica Dolomite</span>
+      <span> Ferroli </span>
+      <span> Kauldeuri </span>
+    </div>
+  </div>
+</section>
+
+<!-- Explore Brands Section -->
+<section class="explore-brands" id="explore-brands">
+  <div class="explore-content">
+    <div class="explore-text">
+      <h2>Eksploro Brandet</h2>
+      <p class="experience-text">Ndriconi shtëpinë tuaj me eksperiencën tonë 20-vjeçare</p>
+      <p class="subtitle">Zbuloni koleksionin tonë të gjerë të produkteve të cilësisë së lartë</p>
+      <button class="btn btn-primary">Shiko Koleksionin</button>
+    </div>
+    
+    <div class="brands-grid">
+      <div class="brand-card">
+        <div class="brand-logo">Eglo</div>
+        <div class="brand-info">
+          <h3>Eglo</h3>
+          <p>Llambat dhe ndriçimi modern për çdo dhomë</p>
+          <span class="brand-category">Ndriçim</span>
+        </div>
+      </div>
+      
+      <div class="brand-card">
+        <div class="brand-logo">Ecosoft</div>
+        <div class="brand-info">
+          <h3>Ecosoft</h3>
+          <p>Produkte të qëndrueshme për mjedisin</p>
+          <span class="brand-category">Eko</span>
+        </div>
+      </div>
+      
+      <div class="brand-card">
+        <div class="brand-logo">Vitra</div>
+        <div class="brand-info">
+          <h3>Vitra</h3>
+          <p>Dizajn dhe funksionalitet në çdo detaj</p>
+          <span class="brand-category">Dizajn</span>
+        </div>
+      </div>
+      
+      <div class="brand-card">
+        <div class="brand-logo">Onsi-Plast</div>
+        <div class="brand-info">
+          <h3>Onsi-Plast</h3>
+          <p>Materiale të cilësisë së lartë për instalime</p>
+          <span class="brand-category">Materiale</span>
+        </div>
+      </div>
+      
+      <div class="brand-card">
+        <div class="brand-logo">Kludi</div>
+        <div class="brand-info">
+          <h3>Kludi</h3>
+          <p>Armaturat dhe aksesorët për banjën tuaj</p>
+          <span class="brand-category">Banjo</span>
+        </div>
+      </div>
+      
+      <div class="brand-card">
+        <div class="brand-logo">Horoz Electric</div>
+        <div class="brand-info">
+          <h3>Horoz Electric</h3>
+          <p>Produkte elektrike të sigurta dhe të qëndrueshme</p>
+          <span class="brand-category">Elektrik</span>
+        </div>
+      </div>
+      
+      <div class="brand-card">
+        <div class="brand-logo">Ceremica Dolomite</div>
+        <div class="brand-info">
+          <h3>Ceremica Dolomite</h3>
+          <p>Pllaka dhe materiale për shtëpinë tuaj</p>
+          <span class="brand-category">Pllaka</span>
+        </div>
+      </div>
+      
+      <div class="brand-card">
+        <div class="brand-logo">Ferroli</div>
+        <div class="brand-info">
+          <h3>Ferroli</h3>
+          <p>Sisteme ngrohje dhe ftohje të avancuara</p>
+          <span class="brand-category">Ngrohje</span>
+        </div>
+      </div>
+      
+      <div class="brand-card">
+        <div class="brand-logo">Kauldeuri</div>
+        <div class="brand-info">
+          <h3>Kauldeuri</h3>
+          <p>Produkte të veçanta për kuzhinën tuaj</p>
+          <span class="brand-category">Kuzhina</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Products Section -->
+  <section class="products" id="products">
+    <h2>Produktet me te shitura</h2>
+    <div class="product-grid">
+      <div class="product-card reveal" data-points="50">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=400&auto=format&fit=crop" alt="Smart LED Lighting"/>
+        <h3>Sistemi LED i Mençur</h3>
+        <p>Ndriçim LED i kontrolluar nga telefoni me AI dhe automatikë</p>
+        <div class="product-footer">
+          <span class="points"><i class="fas fa-gem"></i> 50 pikë</span>
+          <button class="btn-sm">Shto në Shportë</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-points="30">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=400&auto=format&fit=crop" alt="Smart Bathroom Faucet"/>
+        <h3>Armatura e Mençur e Banjos</h3>
+        <p>Armatura me sensorë dhe kontroll të temperaturës nga telefoni</p>
+        <div class="product-footer">
+          <span class="points"><i class="fas fa-gem"></i> 30 pikë</span>
+          <button class="btn-sm">Shto në Shportë</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-points="40">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=400&auto=format&fit=crop" alt="Smart Home Hub"/>
+        <h3>Qendra e Mençur e Shtëpisë</h3>
+        <p>Qendra AI që kontrollon të gjitha pajisjet e shtëpisë tuaj</p>
+        <div class="product-footer">
+          <span class="points"><i class="fas fa-gem"></i> 40 pikë</span>
+          <button class="btn-sm">Shto në Shportë</button>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-points="25">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=400&auto=format&fit=crop" alt="Smart Security Camera"/>
+        <h3>Kamera e Sigurisë AI</h3>
+        <p>Kamera me njohje të fytyrës dhe detektim të lëvizjes</p>
+        <div class="product-footer">
+          <span class="points"><i class="fas fa-gem"></i> 25 pikë</span>
+          <button class="btn-sm">Shto në Shportë</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- Rewards Section -->
+  <section class="rewards" id="rewards">
+    <h2>Katalogu i Shpërblimeve</h2>
+    <div class="rewards-grid">
+      <div class="reward-card reveal" data-cost="100">
+        <h3>Kupon 10% Zbritje</h3>
+        <p>Shkëmbeni për 10% zbritje në porosinë tuaj të radhës.</p>
+        <button class="btn-reward">100 pikë</button>
+      </div>
+      <div class="reward-card reveal" data-cost="200">
+        <h3>Transport Falas</h3>
+        <p>Merrni dorëzim falas për çdo porosi.</p>
+        <button class="btn-reward">200 pikë</button>
+      </div>
+      <div class="reward-card reveal" data-cost="500">
+        <h3>Hoodie Ekskluzive</h3>
+        <p>Merrni hoodie-n tonë të edicionit të kufizuar Teoren .</p>
+        <button class="btn-reward">500 pikë</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section class="about" id="AboutUs">
+    <div class="about-inner">
+      <div class="about-content">
+        <div class="about-text">
+          <h2>Rreth Teoren</h2>
+          <p>Ne kombinojmë stilin modern me një program pikësh që shpërblen besnikërinë tuaj. Produktet tona përzgjidhen me kujdes nga brandet më të mira dhe partnerë të qëndrueshëm.</p>
+          <div class="about-features">
+            <div class="feature">
+              <i class="fas fa-award"></i>
+              <span>20+ Vite Eksperiencë</span>
+            </div>
+            <div class="feature">
+              <i class="fas fa-star"></i>
+              <span>Cilësi e Garantuar</span>
+            </div>
+            <div class="feature">
+              <i class="fas fa-truck"></i>
+              <span>Dorëzim i Shpejtë</span>
+            </div>
+          </div>
+        </div>
+        <div class="lamp-container">
+          <div class="lamp">
+            <div class="lamp-base"></div>
+            <div class="lamp-neck"></div>
+            <div class="lamp-head">
+              <div class="bulb"></div>
+              <div class="light-rays"></div>
+            </div>
+            <div class="lamp-shade"></div>
+          </div>
+          <div class="lamp-shadow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Offers Section -->
+  <section class="offers" id="offers">
+    <div class="offers-container">
+      <h2>Ofertat e Veçanta</h2>
+      <p class="offers-subtitle">Përfitoni nga zbritjet tona ekskluzive për pajisjet e mençura dhe banjon</p>
+      
+      <div class="offers-grid">
+        <div class="offer-card">
+          <div class="offer-badge">-30%</div>
+          <div class="offer-image">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=400&auto=format&fit=crop" alt="Smart LED Bulbs">
+          </div>
+          <div class="offer-content">
+            <h3>Llambat LED të Mençura</h3>
+            <p>Kurseni energji me llambat LED AI që ndizen automatikisht</p>
+            <div class="offer-price">
+              <span class="old-price">€39.99</span>
+              <span class="new-price">€27.99</span>
+            </div>
+            <button class="btn btn-primary">Bli Tani</button>
+          </div>
+        </div>
+
+        <div class="offer-card">
+          <div class="offer-badge">-25%</div>
+          <div class="offer-image">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=400&auto=format&fit=crop" alt="Smart Bathroom Mirror">
+          </div>
+          <div class="offer-content">
+            <h3>Pasqyra e Mençur e Banjos</h3>
+            <p>Pasqyrë me ndriçim LED dhe kontroll nga telefoni</p>
+            <div class="offer-price">
+              <span class="old-price">€199.99</span>
+              <span class="new-price">€149.99</span>
+            </div>
+            <button class="btn btn-primary">Bli Tani</button>
+          </div>
+        </div>
+
+        <div class="offer-card">
+          <div class="offer-badge">-40%</div>
+          <div class="offer-image">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=400&auto=format&fit=crop" alt="Smart Thermostat">
+          </div>
+          <div class="offer-content">
+            <h3>Termostat i Mençur AI</h3>
+            <p>Kontrolloni temperaturën e shtëpisë me inteligjencën artificiale</p>
+            <div class="offer-price">
+              <span class="old-price">€299.99</span>
+              <span class="new-price">€179.99</span>
+            </div>
+            <button class="btn btn-primary">Bli Tani</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="offers-cta">
+        <button class="btn btn-ghost">Shiko Të Gjitha Ofertat</button>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- AI Recommendation System -->
+  <section class="ai-recommendation" id="ai-recommendation">
+    <div class="ai-container">
+      <div class="ai-header">
+        <h2>AI <span class="accent">Këshilluesi</span> Personal</h2>
+        <p>Lëreni AI-në të ju rekomandojë pajisjet perfekte për shtëpinë tuaj</p>
+      </div>
+      
+      <div class="ai-interface">
+        <div class="ai-chat">
+          <div class="ai-message">
+            <div class="ai-avatar">
+              <i class="fas fa-robot"></i>
+            </div>
+            <div class="message-content">
+              <p>Përshëndetje! Jam AI këshilluesi juaj për pajisje të mençura. Më tregoni se çfarë po kërkoni për shtëpinë tuaj dhe do t'ju rekomandoj produktet më të përshtatshme.</p>
+            </div>
+          </div>
+          
+          <div class="user-message">
+            <div class="message-content">
+              <p id="user-input-display">Kërkoj pajisje për banjon...</p>
+            </div>
+            <div class="user-avatar">
+              <i class="fas fa-user"></i>
+            </div>
+          </div>
+          
+          <div class="ai-message" id="ai-response" style="display: none;">
+            <div class="ai-avatar">
+              <i class="fas fa-robot"></i>
+            </div>
+            <div class="message-content">
+              <p id="ai-response-text"></p>
+              <div class="ai-recommendations" id="ai-recommendations"></div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="ai-input-section">
+          <div class="quick-questions">
+            <h4>Pyetje të Shpejta:</h4>
+            <div class="question-buttons">
+              <button class="question-btn" data-question="Kërkoj pajisje për banjon">🚿 Banjo</button>
+              <button class="question-btn" data-question="Kërkoj ndriçim të mençur">💡 Ndriçim</button>
+              <button class="question-btn" data-question="Kërkoj siguri për shtëpinë">🔒 Siguri</button>
+              <button class="question-btn" data-question="Kërkoj kontroll të temperaturës">🌡️ Temperatura</button>
+            </div>
+          </div>
+          
+          <div class="ai-input">
+            <input type="text" id="ai-input-field" placeholder="Shkruani pyetjen tuaj këtu..." maxlength="200">
+            <button id="ai-send-btn">
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+<!-- Contact Section -->
+  <section class="contact" id="Contact">
+    <div class="contact-inner">
+      <h2>Na Kontaktoni</h2>
+      <p>Pyetje, sugjerime, ose bashkëpunime? Dërgoni email tek <a href="mailto:hello@teoren.shop">teoren.shop@gmail.com</a>.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <div class="footer-logo">
+          <h3>Teoren<span>.</span></h3>
+          <p>Pervoja projekte dyqane</p>
+        </div>
+        <div class="footer-description">
+          <p>Ne ofrojmë zgjidhje të plota për ndërtimin dhe renovimin e shtëpive tuaja me cilësi të lartë dhe eksperiencë 20-vjeçare.</p>
+        </div>
+        
+        <div class="footer-sections">
+          <div class="footer-section-item">
+            <h4>Produktet</h4>
+            <ul>
+              <li><a href="#products">Të Gjitha Produktet</a></li>
+              <li><a href="#offers">Ofertat e Veçanta</a></li>
+              <li><a href="#rewards">Shpërblimet</a></li>
+              <li><a href="#explore-brands">Eksploro Brandet</a></li>
+            </ul>
+          </div>
+          
+          <div class="footer-section-item">
+            <h4>Rreth Nesh</h4>
+            <ul>
+              <li><a href="#AboutUs">Historia Jonë</a></li>
+              <li><a href="#explore-brands">Brandet e Partnerëve</a></li>
+              <li><a href="#Contact">Kontakti</a></li>
+              <li><a href="#ai-recommendation">AI Këshilluesi</a></li>
+            </ul>
+          </div>
+          
+          <div class="footer-section-item">
+            <h4>Shërbimet</h4>
+            <ul>
+              <li><a href="#products">Instalime</a></li>
+              <li><a href="#offers">Konsultime</a></li>
+              <li><a href="#rewards">Programi i Pikëve</a></li>
+              <li><a href="#Contact">Mbështetje Teknike</a></li>
+            </ul>
+          </div>
+          
+          <div class="footer-section-item">
+            <h4>Teoren Group</h4>
+            <ul>
+              <li>Teoren Shop</li>
+              <li>Teoren Real Estate</li>
+              <li>Karriera</li>
+              <li>Bashkëpunime</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="footer-bottom-content">
+        <div class="footer-bottom-links">
+          <a href="#">Politika e Privatësisë</a>
+          <a href="#">Kushtet e Përdorimit</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Auth Modal -->
+  <div id="auth-modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="login">Hyr</button>
+        <button class="tab-btn" data-tab="signup">Regjistrohu</button>
+      </div>
+      <form id="login-form" class="tab-form active">
+        <input type="email" placeholder="Email" required/>
+        <input type="password" placeholder="Fjalëkalimi" required/>
+        <button type="submit" class="btn-primary">Hyr</button>
+      </form>
+      <form id="signup-form" class="tab-form">
+        <input type="text" placeholder="Emri i Plotë" required/>
+        <input type="email" placeholder="Email" required/>
+        <input type="password" placeholder="Fjalëkalimi" required/>
+        <button type="submit" class="btn-primary">Krijo Llogari</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- User Dashboard (after login) -->
+  <div id="dashboard" class="dashboard hidden">
+    <div class="dash-header">
+      <h2>Mirë se vini, <span id="user-name">Përdoruesi</span>!</h2>
+      <div class="points-balance">
+        <i class="fas fa-gem"></i> <span id="user-points">0</span> Pikë
+      </div>
+      <button id="close-dash">✕</button>
+    </div>
+    <p>Pikat tuaja rriten me çdo blerje. Vazhdoni të blini!</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
